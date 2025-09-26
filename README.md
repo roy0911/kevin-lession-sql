@@ -23,19 +23,7 @@ create a new README.md file, ctrl + s
 . git add *.full_sub_name
 . git add .
 . git commit -m 'message'
-
-
-
-
-
-
-
-
-
-
-
-
-
+.git push
 
 # others instruction of modify file
 . git reset --soft HEAD~#回到上一動
